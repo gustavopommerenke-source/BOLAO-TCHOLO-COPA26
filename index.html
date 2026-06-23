@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bolão Copa do Mundo 2026</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-trophy">🏆</div>
+      <div class="header-text">
+        <span class="header-eyebrow">FIFA World Cup</span>
+        <h1 class="header-title">BOLÃO 2026</h1>
+      </div>
+      <nav class="header-nav">
+        <button class="nav-btn active" data-view="ranking">Ranking</button>
+        <button class="nav-btn" data-view="participantes">Chaveamentos</button>
+        <button class="nav-btn" data-view="estatisticas">Estatísticas</button>
+        <button class="nav-btn" data-view="admin">Resultados</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="site-main">
+
+    <!-- VIEW: RANKING -->
+    <section id="view-ranking" class="view active">
+      <div class="section-header">
+        <h2 class="section-title">Classificação</h2>
+        <p class="section-sub" id="status-text">Aguardando resultados reais...</p>
+      </div>
+      <div id="ranking-table-wrapper"></div>
+
+      <div class="points-legend">
+        <h3 class="legend-title">Tabela de Pontos</h3>
+        <div class="legend-grid">
+          <div class="legend-item"><span class="legend-pts">1 pt</span><span>Acerto nas Oitavas</span></div>
+          <div class="legend-item"><span class="legend-pts">2 pts</span><span>Acerto nas Quartas</span></div>
+          <div class="legend-item"><span class="legend-pts">4 pts</span><span>Acerto Semifinalista</span></div>
+          <div class="legend-item"><span class="legend-pts">6 pts</span><span>Acerto Finalista</span></div>
+          <div class="legend-item"><span class="legend-pts">10 pts</span><span>Acerto do Campeão</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW: PARTICIPANTES / CHAVEAMENTOS -->
+    <section id="view-participantes" class="view">
+      <div class="section-header">
+        <h2 class="section-title">Chaveamentos</h2>
+        <p class="section-sub">Selecione um participante para ver seu palpite completo</p>
+      </div>
+      <div class="participant-grid" id="participant-cards"></div>
+      <div id="bracket-detail" class="bracket-detail hidden"></div>
+    </section>
+
+    <!-- VIEW: ESTATÍSTICAS -->
+    <section id="view-estatisticas" class="view">
+      <div class="section-header">
+        <h2 class="section-title">Estatísticas</h2>
+        <p class="section-sub">Análise dos palpites de todos os participantes</p>
+      </div>
+      <div id="stats-content"></div>
+    </section>
+
+    <!-- VIEW: ADMIN (Resultados) -->
+    <section id="view-admin" class="view">
+      <div class="section-header">
+        <h2 class="section-title">Inserir Resultados Reais</h2>
+        <p class="section-sub">Informe os vencedores reais de cada fase</p>
+      </div>
+      <div id="admin-content"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Bolão Copa do Mundo 2026 · Feito com ⚽ e muito suspense</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

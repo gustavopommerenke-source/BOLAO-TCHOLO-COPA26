@@ -1,0 +1,422 @@
+{
+  "torneio": {
+    "nome": "Copa do Mundo 2026",
+    "edicao": "FIFA World Cup 2026"
+  },
+  "pontuacao": {
+    "oitavas": 1,
+    "quartas": 2,
+    "semi": 4,
+    "final": 6,
+    "campeao": 10
+  },
+  "resultados_reais": {
+    "oitavas": [],
+    "quartas": [],
+    "semi": [],
+    "final_2o": null,
+    "campeao": null
+  },
+  "participantes": [
+    {
+      "id": "alison",
+      "nome": "Alison",
+      "campeao": "Brasil",
+      "vice": "França",
+      "semi": ["Brasil", "França"],
+      "quartas": ["Brasil", "França", "Marrocos", "Argentina"],
+      "oitavas": ["Alemanha", "França", "Marrocos", "Croácia", "Brasil", "Inglaterra", "Argentina", "Portugal"],
+      "chaveamento": {
+        "oitavas": [
+          { "jogo": 1, "time1": "Alemanha", "time2": "Turquia", "vencedor": "Alemanha" },
+          { "jogo": 2, "time1": "França", "time2": "Suécia", "vencedor": "França" },
+          { "jogo": 3, "time1": "Tchéquia", "time2": "Suíça", "vencedor": "Tchéquia" },
+          { "jogo": 4, "time1": "Japão", "time2": "Marrocos", "vencedor": "Marrocos" },
+          { "jogo": 5, "time1": "Colômbia", "time2": "Croácia", "vencedor": "Croácia" },
+          { "jogo": 6, "time1": "Espanha", "time2": "Áustria", "vencedor": "Espanha" },
+          { "jogo": 7, "time1": "EUA", "time2": "Equador", "vencedor": "Equador" },
+          { "jogo": 8, "time1": "Bélgica", "time2": "Arábia", "vencedor": "Bélgica" },
+          { "jogo": 9, "time1": "Brasil", "time2": "Holanda", "vencedor": "Brasil" },
+          { "jogo": 10, "time1": "Costa do Marfim", "time2": "Noruega", "vencedor": "Costa do Marfim" },
+          { "jogo": 11, "time1": "México", "time2": "Escócia", "vencedor": "México" },
+          { "jogo": 12, "time1": "Inglaterra", "time2": "Iraque", "vencedor": "Inglaterra" },
+          { "jogo": 13, "time1": "Argentina", "time2": "Uruguai", "vencedor": "Argentina" },
+          { "jogo": 14, "time1": "Paraguai", "time2": "Egito", "vencedor": "Paraguai" },
+          { "jogo": 15, "time1": "Canadá", "time2": "Angola", "vencedor": "Canadá" },
+          { "jogo": 16, "time1": "Portugal", "time2": "Gana", "vencedor": "Portugal" }
+        ],
+        "quartas": [
+          { "jogo": 1, "time1": "Alemanha", "time2": "França", "vencedor": "França" },
+          { "jogo": 2, "time1": "Tchéquia", "time2": "Marrocos", "vencedor": "Marrocos" },
+          { "jogo": 3, "time1": "Croácia", "time2": "Espanha", "vencedor": "Croácia" },
+          { "jogo": 4, "time1": "Equador", "time2": "Bélgica", "vencedor": "Equador" },
+          { "jogo": 5, "time1": "Brasil", "time2": "Costa do Marfim", "vencedor": "Brasil" },
+          { "jogo": 6, "time1": "México", "time2": "Inglaterra", "vencedor": "Inglaterra" },
+          { "jogo": 7, "time1": "Argentina", "time2": "Paraguai", "vencedor": "Argentina" },
+          { "jogo": 8, "time1": "Canadá", "time2": "Portugal", "vencedor": "Portugal" }
+        ],
+        "semi": [
+          { "jogo": 1, "time1": "França", "time2": "Marrocos", "vencedor": "França" },
+          { "jogo": 2, "time1": "Croácia", "time2": "Equador", "vencedor": "Croácia" },
+          { "jogo": 3, "time1": "Brasil", "time2": "Inglaterra", "vencedor": "Brasil" },
+          { "jogo": 4, "time1": "Argentina", "time2": "Portugal", "vencedor": "Argentina" }
+        ],
+        "final": [
+          { "jogo": 1, "time1": "França", "time2": "Croácia", "vencedor": "França" },
+          { "jogo": 2, "time1": "Brasil", "time2": "Argentina", "vencedor": "Brasil" }
+        ],
+        "decisao": { "time1": "França", "time2": "Brasil", "campeao": "Brasil", "vice": "França" }
+      }
+    },
+    {
+      "id": "beto",
+      "nome": "Beto",
+      "campeao": "França",
+      "vice": "Portugal",
+      "semi": ["França", "Portugal"],
+      "quartas": ["França", "Marrocos", "Espanha", "Portugal"],
+      "oitavas": ["Alemanha", "França", "Marrocos", "Holanda", "Colômbia", "Espanha", "Bélgica", "Portugal"],
+      "chaveamento": {
+        "oitavas": [
+          { "jogo": 1, "time1": "Alemanha", "time2": "Escócia", "vencedor": "Alemanha" },
+          { "jogo": 2, "time1": "França", "time2": "Austrália", "vencedor": "França" },
+          { "jogo": 3, "time1": "África do Sul", "time2": "Canadá", "vencedor": "Canadá" },
+          { "jogo": 4, "time1": "Holanda", "time2": "Brasil", "vencedor": "Holanda" },
+          { "jogo": 5, "time1": "Colômbia", "time2": "Croácia", "vencedor": "Colômbia" },
+          { "jogo": 6, "time1": "Espanha", "time2": "Áustria", "vencedor": "Espanha" },
+          { "jogo": 7, "time1": "Paraguai", "time2": "Suécia", "vencedor": "Suécia" },
+          { "jogo": 8, "time1": "Bélgica", "time2": "México", "vencedor": "Bélgica" },
+          { "jogo": 9, "time1": "Marrocos", "time2": "Japão", "vencedor": "Marrocos" },
+          { "jogo": 10, "time1": "Costa do Marfim", "time2": "Senegal", "vencedor": "Senegal" },
+          { "jogo": 11, "time1": "Coreia", "time2": "Arábia", "vencedor": "Coreia" },
+          { "jogo": 12, "time1": "Inglaterra", "time2": "Noruega", "vencedor": "Inglaterra" },
+          { "jogo": 13, "time1": "Argentina", "time2": "Uruguai", "vencedor": "Argentina" },
+          { "jogo": 14, "time1": "EUA", "time2": "Egito", "vencedor": "EUA" },
+          { "jogo": 15, "time1": "Suíça", "time2": "Irã", "vencedor": "Suíça" },
+          { "jogo": 16, "time1": "Portugal", "time2": "Gana", "vencedor": "Portugal" }
+        ],
+        "quartas": [
+          { "jogo": 1, "time1": "Alemanha", "time2": "França", "vencedor": "França" },
+          { "jogo": 2, "time1": "Canadá", "time2": "Holanda", "vencedor": "Holanda" },
+          { "jogo": 3, "time1": "Colômbia", "time2": "Espanha", "vencedor": "Espanha" },
+          { "jogo": 4, "time1": "Suécia", "time2": "Bélgica", "vencedor": "Bélgica" },
+          { "jogo": 5, "time1": "Marrocos", "time2": "Senegal", "vencedor": "Marrocos" },
+          { "jogo": 6, "time1": "Coreia", "time2": "Inglaterra", "vencedor": "Inglaterra" },
+          { "jogo": 7, "time1": "Argentina", "time2": "EUA", "vencedor": "Argentina" },
+          { "jogo": 8, "time1": "Suíça", "time2": "Portugal", "vencedor": "Portugal" }
+        ],
+        "semi": [
+          { "jogo": 1, "time1": "França", "time2": "Holanda", "vencedor": "França" },
+          { "jogo": 2, "time1": "Espanha", "time2": "Bélgica", "vencedor": "Espanha" },
+          { "jogo": 3, "time1": "Marrocos", "time2": "Inglaterra", "vencedor": "Marrocos" },
+          { "jogo": 4, "time1": "Argentina", "time2": "Portugal", "vencedor": "Portugal" }
+        ],
+        "final": [
+          { "jogo": 1, "time1": "França", "time2": "Espanha", "vencedor": "França" },
+          { "jogo": 2, "time1": "Marrocos", "time2": "Portugal", "vencedor": "Portugal" }
+        ],
+        "decisao": { "time1": "França", "time2": "Portugal", "campeao": "França", "vice": "Portugal" }
+      }
+    },
+    {
+      "id": "dalton",
+      "nome": "Dalton",
+      "campeao": "Espanha",
+      "vice": "Argentina",
+      "semi": ["Espanha", "Argentina"],
+      "quartas": ["França", "Espanha", "Brasil", "Argentina"],
+      "oitavas": ["Alemanha", "França", "Marrocos", "Espanha", "Brasil", "Croácia", "Argentina", "Portugal"],
+      "chaveamento": {
+        "oitavas": [
+          { "jogo": 1, "time1": "Alemanha", "time2": "Escócia", "vencedor": "Alemanha" },
+          { "jogo": 2, "time1": "França", "time2": "Tunísia", "vencedor": "França" },
+          { "jogo": 3, "time1": "Coreia", "time2": "Suíça", "vencedor": "Suíça" },
+          { "jogo": 4, "time1": "Holanda", "time2": "Marrocos", "vencedor": "Marrocos" },
+          { "jogo": 5, "time1": "Colômbia", "time2": "Inglaterra", "vencedor": "Inglaterra" },
+          { "jogo": 6, "time1": "Espanha", "time2": "Áustria", "vencedor": "Espanha" },
+          { "jogo": 7, "time1": "Paraguai", "time2": "Bósnia", "vencedor": "Paraguai" },
+          { "jogo": 8, "time1": "Bélgica", "time2": "México", "vencedor": "Bélgica" },
+          { "jogo": 9, "time1": "Brasil", "time2": "Japão", "vencedor": "Brasil" },
+          { "jogo": 10, "time1": "Equador", "time2": "Senegal", "vencedor": "Equador" },
+          { "jogo": 11, "time1": "Arábia", "time2": "Croácia", "vencedor": "Arábia" },
+          { "jogo": 12, "time1": "Croácia", "time2": "Costa do Marfim", "vencedor": "Croácia" },
+          { "jogo": 13, "time1": "Argentina", "time2": "Uruguai", "vencedor": "Argentina" },
+          { "jogo": 14, "time1": "Turquia", "time2": "Egito", "vencedor": "Turquia" },
+          { "jogo": 15, "time1": "Canadá", "time2": "Irã", "vencedor": "Canadá" },
+          { "jogo": 16, "time1": "Portugal", "time2": "EUA", "vencedor": "Portugal" }
+        ],
+        "quartas": [
+          { "jogo": 1, "time1": "Alemanha", "time2": "França", "vencedor": "França" },
+          { "jogo": 2, "time1": "Suíça", "time2": "Marrocos", "vencedor": "Marrocos" },
+          { "jogo": 3, "time1": "Inglaterra", "time2": "Espanha", "vencedor": "Espanha" },
+          { "jogo": 4, "time1": "Paraguai", "time2": "Bélgica", "vencedor": "Bélgica" },
+          { "jogo": 5, "time1": "Brasil", "time2": "Equador", "vencedor": "Brasil" },
+          { "jogo": 6, "time1": "Arábia", "time2": "Croácia", "vencedor": "Croácia" },
+          { "jogo": 7, "time1": "Argentina", "time2": "Turquia", "vencedor": "Argentina" },
+          { "jogo": 8, "time1": "Canadá", "time2": "Portugal", "vencedor": "Portugal" }
+        ],
+        "semi": [
+          { "jogo": 1, "time1": "França", "time2": "Marrocos", "vencedor": "França" },
+          { "jogo": 2, "time1": "Espanha", "time2": "Bélgica", "vencedor": "Espanha" },
+          { "jogo": 3, "time1": "Brasil", "time2": "Croácia", "vencedor": "Brasil" },
+          { "jogo": 4, "time1": "Argentina", "time2": "Portugal", "vencedor": "Argentina" }
+        ],
+        "final": [
+          { "jogo": 1, "time1": "França", "time2": "Espanha", "vencedor": "Espanha" },
+          { "jogo": 2, "time1": "Brasil", "time2": "Argentina", "vencedor": "Argentina" }
+        ],
+        "decisao": { "time1": "Espanha", "time2": "Argentina", "campeao": "Espanha", "vice": "Argentina" }
+      }
+    },
+    {
+      "id": "dani",
+      "nome": "Dani",
+      "campeao": "França",
+      "vice": "Inglaterra",
+      "semi": ["França", "Inglaterra"],
+      "quartas": ["França", "Espanha", "Brasil", "Argentina"],
+      "oitavas": ["Alemanha", "França", "Marrocos", "Espanha", "Brasil", "Inglaterra", "Argentina", "Portugal"],
+      "chaveamento": {
+        "oitavas": [
+          { "jogo": 1, "time1": "Alemanha", "time2": "Turquia", "vencedor": "Alemanha" },
+          { "jogo": 2, "time1": "França", "time2": "Suécia", "vencedor": "França" },
+          { "jogo": 3, "time1": "Coreia", "time2": "Canadá", "vencedor": "Canadá" },
+          { "jogo": 4, "time1": "Holanda", "time2": "Marrocos", "vencedor": "Marrocos" },
+          { "jogo": 5, "time1": "Colômbia", "time2": "Croácia", "vencedor": "Croácia" },
+          { "jogo": 6, "time1": "Espanha", "time2": "Áustria", "vencedor": "Espanha" },
+          { "jogo": 7, "time1": "EUA", "time2": "Costa do Marfim", "vencedor": "Costa do Marfim" },
+          { "jogo": 8, "time1": "Bélgica", "time2": "Tchéquia", "vencedor": "Bélgica" },
+          { "jogo": 9, "time1": "Brasil", "time2": "Japão", "vencedor": "Brasil" },
+          { "jogo": 10, "time1": "Equador", "time2": "Senegal", "vencedor": "Senegal" },
+          { "jogo": 11, "time1": "México", "time2": "Escócia", "vencedor": "Escócia" },
+          { "jogo": 12, "time1": "Inglaterra", "time2": "Noruega", "vencedor": "Inglaterra" },
+          { "jogo": 13, "time1": "Argentina", "time2": "Uruguai", "vencedor": "Argentina" },
+          { "jogo": 14, "time1": "Egito", "time2": "Paraguai", "vencedor": "Egito" },
+          { "jogo": 15, "time1": "Suíça", "time2": "Nova Zelândia", "vencedor": "Suíça" },
+          { "jogo": 16, "time1": "Portugal", "time2": "Gana", "vencedor": "Portugal" }
+        ],
+        "quartas": [
+          { "jogo": 1, "time1": "Alemanha", "time2": "França", "vencedor": "França" },
+          { "jogo": 2, "time1": "Canadá", "time2": "Marrocos", "vencedor": "Marrocos" },
+          { "jogo": 3, "time1": "Croácia", "time2": "Espanha", "vencedor": "Espanha" },
+          { "jogo": 4, "time1": "Costa do Marfim", "time2": "Bélgica", "vencedor": "Bélgica" },
+          { "jogo": 5, "time1": "Brasil", "time2": "Equador", "vencedor": "Brasil" },
+          { "jogo": 6, "time1": "Escócia", "time2": "Inglaterra", "vencedor": "Inglaterra" },
+          { "jogo": 7, "time1": "Argentina", "time2": "Egito", "vencedor": "Argentina" },
+          { "jogo": 8, "time1": "Suíça", "time2": "Portugal", "vencedor": "Portugal" }
+        ],
+        "semi": [
+          { "jogo": 1, "time1": "França", "time2": "Marrocos", "vencedor": "França" },
+          { "jogo": 2, "time1": "Espanha", "time2": "Bélgica", "vencedor": "Espanha" },
+          { "jogo": 3, "time1": "Brasil", "time2": "Inglaterra", "vencedor": "Inglaterra" },
+          { "jogo": 4, "time1": "Argentina", "time2": "Portugal", "vencedor": "Argentina" }
+        ],
+        "final": [
+          { "jogo": 1, "time1": "França", "time2": "Espanha", "vencedor": "França" },
+          { "jogo": 2, "time1": "Inglaterra", "time2": "Argentina", "vencedor": "Inglaterra" }
+        ],
+        "decisao": { "time1": "França", "time2": "Inglaterra", "campeao": "França", "vice": "Inglaterra" }
+      }
+    },
+    {
+      "id": "guga",
+      "nome": "Guga",
+      "campeao": "Portugal",
+      "vice": "França",
+      "semi": ["Portugal", "França"],
+      "quartas": ["França", "Espanha", "Inglaterra", "Portugal"],
+      "oitavas": ["Alemanha", "França", "Coreia", "Brasil", "Colômbia", "Espanha", "Argentina", "Portugal"],
+      "chaveamento": {
+        "oitavas": [
+          { "jogo": 1, "time1": "Alemanha", "time2": "Escócia", "vencedor": "Alemanha" },
+          { "jogo": 2, "time1": "França", "time2": "Japão", "vencedor": "França" },
+          { "jogo": 3, "time1": "Coreia", "time2": "Canadá", "vencedor": "Coreia" },
+          { "jogo": 4, "time1": "Holanda", "time2": "Brasil", "vencedor": "Brasil" },
+          { "jogo": 5, "time1": "Colômbia", "time2": "Croácia", "vencedor": "Colômbia" },
+          { "jogo": 6, "time1": "Espanha", "time2": "Áustria", "vencedor": "Espanha" },
+          { "jogo": 7, "time1": "EUA", "time2": "Bósnia", "vencedor": "EUA" },
+          { "jogo": 8, "time1": "Bélgica", "time2": "África do Sul", "vencedor": "Bélgica" },
+          { "jogo": 9, "time1": "Marrocos", "time2": "Suécia", "vencedor": "Marrocos" },
+          { "jogo": 10, "time1": "Equador", "time2": "Noruega", "vencedor": "Equador" },
+          { "jogo": 11, "time1": "México", "time2": "Arábia", "vencedor": "México" },
+          { "jogo": 12, "time1": "Inglaterra", "time2": "Costa do Marfim", "vencedor": "Inglaterra" },
+          { "jogo": 13, "time1": "Argentina", "time2": "Uruguai", "vencedor": "Argentina" },
+          { "jogo": 14, "time1": "Austrália", "time2": "Egito", "vencedor": "Austrália" },
+          { "jogo": 15, "time1": "Suíça", "time2": "Nova Zelândia", "vencedor": "Suíça" },
+          { "jogo": 16, "time1": "Portugal", "time2": "Turquia", "vencedor": "Portugal" }
+        ],
+        "quartas": [
+          { "jogo": 1, "time1": "Alemanha", "time2": "França", "vencedor": "França" },
+          { "jogo": 2, "time1": "Coreia", "time2": "Brasil", "vencedor": "Brasil" },
+          { "jogo": 3, "time1": "Colômbia", "time2": "Espanha", "vencedor": "Espanha" },
+          { "jogo": 4, "time1": "EUA", "time2": "Bélgica", "vencedor": "EUA" },
+          { "jogo": 5, "time1": "Marrocos", "time2": "Equador", "vencedor": "Marrocos" },
+          { "jogo": 6, "time1": "México", "time2": "Inglaterra", "vencedor": "Inglaterra" },
+          { "jogo": 7, "time1": "Argentina", "time2": "Austrália", "vencedor": "Argentina" },
+          { "jogo": 8, "time1": "Suíça", "time2": "Portugal", "vencedor": "Portugal" }
+        ],
+        "semi": [
+          { "jogo": 1, "time1": "França", "time2": "Brasil", "vencedor": "França" },
+          { "jogo": 2, "time1": "Espanha", "time2": "EUA", "vencedor": "Espanha" },
+          { "jogo": 3, "time1": "Marrocos", "time2": "Inglaterra", "vencedor": "Inglaterra" },
+          { "jogo": 4, "time1": "Argentina", "time2": "Portugal", "vencedor": "Portugal" }
+        ],
+        "final": [
+          { "jogo": 1, "time1": "França", "time2": "Espanha", "vencedor": "França" },
+          { "jogo": 2, "time1": "Inglaterra", "time2": "Portugal", "vencedor": "Portugal" }
+        ],
+        "decisao": { "time1": "França", "time2": "Portugal", "campeao": "Portugal", "vice": "França" }
+      }
+    },
+    {
+      "id": "guto",
+      "nome": "Guto",
+      "campeao": "Espanha",
+      "vice": "Inglaterra",
+      "semi": ["Espanha", "Inglaterra"],
+      "quartas": ["França", "Espanha", "Brasil", "Argentina"],
+      "oitavas": ["Alemanha", "França", "Holanda", "Espanha", "Brasil", "Inglaterra", "Argentina", "Portugal"],
+      "chaveamento": {
+        "oitavas": [
+          { "jogo": 1, "time1": "Alemanha", "time2": "Escócia", "vencedor": "Alemanha" },
+          { "jogo": 2, "time1": "França", "time2": "Suécia", "vencedor": "França" },
+          { "jogo": 3, "time1": "Tchéquia", "time2": "Canadá", "vencedor": "Canadá" },
+          { "jogo": 4, "time1": "Holanda", "time2": "Marrocos", "vencedor": "Holanda" },
+          { "jogo": 5, "time1": "Colômbia", "time2": "Croácia", "vencedor": "Colômbia" },
+          { "jogo": 6, "time1": "Espanha", "time2": "Áustria", "vencedor": "Espanha" },
+          { "jogo": 7, "time1": "EUA", "time2": "Catar", "vencedor": "EUA" },
+          { "jogo": 8, "time1": "Bélgica", "time2": "África do Sul", "vencedor": "Bélgica" },
+          { "jogo": 9, "time1": "Brasil", "time2": "Japão", "vencedor": "Brasil" },
+          { "jogo": 10, "time1": "Costa do Marfim", "time2": "Noruega", "vencedor": "Noruega" },
+          { "jogo": 11, "time1": "México", "time2": "Arábia", "vencedor": "México" },
+          { "jogo": 12, "time1": "Inglaterra", "time2": "Equador", "vencedor": "Inglaterra" },
+          { "jogo": 13, "time1": "Argentina", "time2": "Uruguai", "vencedor": "Argentina" },
+          { "jogo": 14, "time1": "Egito", "time2": "Austrália", "vencedor": "Egito" },
+          { "jogo": 15, "time1": "Suíça", "time2": "Nova Zelândia", "vencedor": "Suíça" },
+          { "jogo": 16, "time1": "Portugal", "time2": "Turquia", "vencedor": "Portugal" }
+        ],
+        "quartas": [
+          { "jogo": 1, "time1": "Alemanha", "time2": "França", "vencedor": "França" },
+          { "jogo": 2, "time1": "Canadá", "time2": "Holanda", "vencedor": "Holanda" },
+          { "jogo": 3, "time1": "Colômbia", "time2": "Espanha", "vencedor": "Espanha" },
+          { "jogo": 4, "time1": "EUA", "time2": "Bélgica", "vencedor": "EUA" },
+          { "jogo": 5, "time1": "Brasil", "time2": "Noruega", "vencedor": "Brasil" },
+          { "jogo": 6, "time1": "México", "time2": "Inglaterra", "vencedor": "Inglaterra" },
+          { "jogo": 7, "time1": "Argentina", "time2": "Egito", "vencedor": "Argentina" },
+          { "jogo": 8, "time1": "Suíça", "time2": "Portugal", "vencedor": "Portugal" }
+        ],
+        "semi": [
+          { "jogo": 1, "time1": "França", "time2": "Holanda", "vencedor": "França" },
+          { "jogo": 2, "time1": "Espanha", "time2": "EUA", "vencedor": "Espanha" },
+          { "jogo": 3, "time1": "Brasil", "time2": "Inglaterra", "vencedor": "Inglaterra" },
+          { "jogo": 4, "time1": "Argentina", "time2": "Portugal", "vencedor": "Argentina" }
+        ],
+        "final": [
+          { "jogo": 1, "time1": "França", "time2": "Espanha", "vencedor": "Espanha" },
+          { "jogo": 2, "time1": "Inglaterra", "time2": "Argentina", "vencedor": "Inglaterra" }
+        ],
+        "decisao": { "time1": "Espanha", "time2": "Inglaterra", "campeao": "Espanha", "vice": "Inglaterra" }
+      }
+    },
+    {
+      "id": "lucas",
+      "nome": "Lucas",
+      "campeao": "Espanha",
+      "vice": "Japão",
+      "semi": ["Espanha", "Japão"],
+      "quartas": ["França", "Espanha", "Japão", "Portugal"],
+      "oitavas": ["Alemanha", "França", "Holanda", "Espanha", "Japão", "Inglaterra", "EUA", "Portugal"],
+      "chaveamento": {
+        "oitavas": [
+          { "jogo": 1, "time1": "Alemanha", "time2": "Paraguai", "vencedor": "Alemanha" },
+          { "jogo": 2, "time1": "França", "time2": "Suécia", "vencedor": "França" },
+          { "jogo": 3, "time1": "Coreia", "time2": "Canadá", "vencedor": "Coreia" },
+          { "jogo": 4, "time1": "Holanda", "time2": "Marrocos", "vencedor": "Holanda" },
+          { "jogo": 5, "time1": "Colômbia", "time2": "Croácia", "vencedor": "Colômbia" },
+          { "jogo": 6, "time1": "Espanha", "time2": "Argentina", "vencedor": "Espanha" },
+          { "jogo": 7, "time1": "Turquia", "time2": "Bósnia", "vencedor": "Turquia" },
+          { "jogo": 8, "time1": "Bélgica", "time2": "Tchéquia", "vencedor": "Bélgica" },
+          { "jogo": 9, "time1": "Brasil", "time2": "Japão", "vencedor": "Japão" },
+          { "jogo": 10, "time1": "Noruega", "time2": "Costa do Marfim", "vencedor": "Noruega" },
+          { "jogo": 11, "time1": "México", "time2": "Escócia", "vencedor": "México" },
+          { "jogo": 12, "time1": "Inglaterra", "time2": "Senegal", "vencedor": "Inglaterra" },
+          { "jogo": 13, "time1": "Áustria", "time2": "EUA", "vencedor": "EUA" },
+          { "jogo": 14, "time1": "EUA", "time2": "Egito", "vencedor": "EUA" },
+          { "jogo": 15, "time1": "Suíça", "time2": "Argélia", "vencedor": "Suíça" },
+          { "jogo": 16, "time1": "Portugal", "time2": "Equador", "vencedor": "Portugal" }
+        ],
+        "quartas": [
+          { "jogo": 1, "time1": "Alemanha", "time2": "França", "vencedor": "França" },
+          { "jogo": 2, "time1": "Coreia", "time2": "Holanda", "vencedor": "Holanda" },
+          { "jogo": 3, "time1": "Colômbia", "time2": "Espanha", "vencedor": "Espanha" },
+          { "jogo": 4, "time1": "Turquia", "time2": "Bélgica", "vencedor": "Turquia" },
+          { "jogo": 5, "time1": "Japão", "time2": "Noruega", "vencedor": "Japão" },
+          { "jogo": 6, "time1": "México", "time2": "Inglaterra", "vencedor": "Inglaterra" },
+          { "jogo": 7, "time1": "EUA", "time2": "EUA", "vencedor": "EUA" },
+          { "jogo": 8, "time1": "Suíça", "time2": "Portugal", "vencedor": "Portugal" }
+        ],
+        "semi": [
+          { "jogo": 1, "time1": "França", "time2": "Holanda", "vencedor": "França" },
+          { "jogo": 2, "time1": "Espanha", "time2": "Turquia", "vencedor": "Espanha" },
+          { "jogo": 3, "time1": "Japão", "time2": "Inglaterra", "vencedor": "Japão" },
+          { "jogo": 4, "time1": "EUA", "time2": "Portugal", "vencedor": "Portugal" }
+        ],
+        "final": [
+          { "jogo": 1, "time1": "França", "time2": "Espanha", "vencedor": "Espanha" },
+          { "jogo": 2, "time1": "Japão", "time2": "Portugal", "vencedor": "Japão" }
+        ],
+        "decisao": { "time1": "Espanha", "time2": "Japão", "campeao": "Espanha", "vice": "Japão" }
+      }
+    },
+    {
+      "id": "panda",
+      "nome": "Panda",
+      "campeao": "Portugal",
+      "vice": "Espanha",
+      "semi": ["Portugal", "Espanha"],
+      "quartas": ["Noruega", "Espanha", "França", "Portugal"],
+      "oitavas": ["Noruega", "Marrocos", "Espanha", "Turquia", "França", "Inglaterra", "Argentina", "Portugal"],
+      "chaveamento": {
+        "oitavas": [
+          { "jogo": 1, "time1": "Alemanha", "time2": "Escócia", "vencedor": "Alemanha" },
+          { "jogo": 2, "time1": "Noruega", "time2": "Paraguai", "vencedor": "Noruega" },
+          { "jogo": 3, "time1": "Coreia", "time2": "Canadá", "vencedor": "Canadá" },
+          { "jogo": 4, "time1": "Holanda", "time2": "Marrocos", "vencedor": "Marrocos" },
+          { "jogo": 5, "time1": "Colômbia", "time2": "Croácia", "vencedor": "Colômbia" },
+          { "jogo": 6, "time1": "Espanha", "time2": "Áustria", "vencedor": "Espanha" },
+          { "jogo": 7, "time1": "Turquia", "time2": "Costa do Marfim", "vencedor": "Turquia" },
+          { "jogo": 8, "time1": "Egito", "time2": "África do Sul", "vencedor": "Egito" },
+          { "jogo": 9, "time1": "Brasil", "time2": "Japão", "vencedor": "França" },
+          { "jogo": 10, "time1": "França", "time2": "Equador", "vencedor": "França" },
+          { "jogo": 11, "time1": "México", "time2": "Cabo Verde", "vencedor": "México" },
+          { "jogo": 12, "time1": "Inglaterra", "time2": "RDC", "vencedor": "Inglaterra" },
+          { "jogo": 13, "time1": "Argentina", "time2": "Uruguai", "vencedor": "Argentina" },
+          { "jogo": 14, "time1": "EUA", "time2": "Bélgica", "vencedor": "EUA" },
+          { "jogo": 15, "time1": "Argélia", "time2": "Portugal", "vencedor": "Portugal" },
+          { "jogo": 16, "time1": "Portugal", "time2": "Senegal", "vencedor": "Portugal" }
+        ],
+        "quartas": [
+          { "jogo": 1, "time1": "Alemanha", "time2": "Noruega", "vencedor": "Noruega" },
+          { "jogo": 2, "time1": "Canadá", "time2": "Marrocos", "vencedor": "Marrocos" },
+          { "jogo": 3, "time1": "Colômbia", "time2": "Espanha", "vencedor": "Espanha" },
+          { "jogo": 4, "time1": "Turquia", "time2": "Egito", "vencedor": "Turquia" },
+          { "jogo": 5, "time1": "França", "time2": "México", "vencedor": "França" },
+          { "jogo": 6, "time1": "Inglaterra", "time2": "Argentina", "vencedor": "Inglaterra" },
+          { "jogo": 7, "time1": "Argentina", "time2": "EUA", "vencedor": "Argentina" },
+          { "jogo": 8, "time1": "Argélia", "time2": "Portugal", "vencedor": "Portugal" }
+        ],
+        "semi": [
+          { "jogo": 1, "time1": "Noruega", "time2": "Marrocos", "vencedor": "Noruega" },
+          { "jogo": 2, "time1": "Espanha", "time2": "Turquia", "vencedor": "Espanha" },
+          { "jogo": 3, "time1": "França", "time2": "Inglaterra", "vencedor": "França" },
+          { "jogo": 4, "time1": "Argentina", "time2": "Portugal", "vencedor": "Portugal" }
+        ],
+        "final": [
+          { "jogo": 1, "time1": "Noruega", "time2": "Espanha", "vencedor": "Espanha" },
+          { "jogo": 2, "time1": "França", "time2": "Portugal", "vencedor": "Portugal" }
+        ],
+        "decisao": { "time1": "Espanha", "time2": "Portugal", "campeao": "Portugal", "vice": "Espanha" }
+      }
+    }
+  ]
+}
